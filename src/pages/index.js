@@ -82,6 +82,7 @@ const IndexPage = () => (
       />
       <h1>
         Welcome to <b>Gatsby!</b>
+        <Link to="/about">About</Link>
       </h1>
       <p className={styles.intro}>
         <b>Example pages:</b>{" "}

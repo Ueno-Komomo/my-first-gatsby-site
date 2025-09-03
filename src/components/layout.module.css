@@ -1,0 +1,22 @@
+/* src/components/layout.module.css */
+/* src/components/layout.module.css */
+.container {
+  margin: 0 auto;
+  max-width: 960px;
+  padding: 1rem;
+}
+
+.heading {
+  color: rebeccapurple;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  padding-left: 0;
+}
+.nav-link-item {
+  padding-right: 2rem;
+}
+.nav-link-text {
+  color: black;
+}
